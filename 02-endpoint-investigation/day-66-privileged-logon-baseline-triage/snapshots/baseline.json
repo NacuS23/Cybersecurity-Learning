@@ -1,0 +1,17 @@
+[
+  {
+    "category": "SYSTEM",
+    "logon_type": 5,
+    "matched_events": 7
+  },
+  {
+    "category": "LOCAL SERVICE",
+    "logon_type": 5,
+    "matched_events": 3
+  },
+  {
+    "category": "NETWORK SERVICE",
+    "logon_type": 5,
+    "matched_events": 2
+  }
+]
