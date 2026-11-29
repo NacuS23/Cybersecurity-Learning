@@ -1,0 +1,20 @@
+test_alert_count (test_detector.TestDetector.test_alert_count) ... ok
+test_distinct_pairs (test_detector.TestDetector.test_distinct_pairs) ... ok
+test_empty (test_detector.TestDetector.test_empty) ... ok
+test_missing_parent_not_alerted (test_detector.TestDetector.test_missing_parent_not_alerted) ... ok
+test_no_command_or_host_data_printed (test_detector.TestDetector.test_no_command_or_host_data_printed) ... ok
+test_non_office_parent_is_not_flag (test_detector.TestDetector.test_non_office_parent_is_not_flag) ... ok
+test_office_with_benign_child_not_flag (test_detector.TestDetector.test_office_with_benign_child_not_flag) ... ok
+test_quoted_paths (test_detector.TestDetector.test_quoted_paths) ... ok
+test_rejects_bad_json (test_detector.TestDetector.test_rejects_bad_json) ... ok
+test_rejects_naive_datetime (test_detector.TestDetector.test_rejects_naive_datetime) ... ok
+test_rejects_unknown_fields (test_detector.TestDetector.test_rejects_unknown_fields) ... ok
+test_rejects_wrong_event_id (test_detector.TestDetector.test_rejects_wrong_event_id) ... ok
+test_sample_size (test_detector.TestDetector.test_sample_size) ... ok
+test_script_names (test_detector.TestDetector.test_script_names) ... ok
+test_windows_path_portability (test_detector.TestDetector.test_windows_path_portability) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.002s
+
+OK
