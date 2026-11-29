@@ -1,0 +1,61 @@
+{
+  "baseline_total_matched_events": 12,
+  "changed_groups": [
+    {
+      "baseline_events": 2,
+      "category": "NETWORK SERVICE",
+      "change": -1,
+      "current_events": 1,
+      "logon_type": 5
+    },
+    {
+      "baseline_events": 0,
+      "category": "OTHER / UNCLASSIFIED",
+      "change": 1,
+      "current_events": 1,
+      "logon_type": 2
+    },
+    {
+      "baseline_events": 0,
+      "category": "OTHER / UNCLASSIFIED",
+      "change": 1,
+      "current_events": 1,
+      "logon_type": 10
+    },
+    {
+      "baseline_events": 7,
+      "category": "SYSTEM",
+      "change": -1,
+      "current_events": 6,
+      "logon_type": 5
+    }
+  ],
+  "current_total_matched_events": 12,
+  "groups_for_contextual_review": [
+    {
+      "baseline_events": 0,
+      "category": "OTHER / UNCLASSIFIED",
+      "logon_type": 2,
+      "matched_events": 1,
+      "review_reasons": [
+        "IDENTITY_CONTEXT_NEEDED",
+        "NEW_CATEGORY_LOGON_TYPE_COMBINATION"
+      ],
+      "verdict": "INVESTIGATE_CONTEXT_NOT_CONFIRMED_ATTACK"
+    },
+    {
+      "baseline_events": 0,
+      "category": "OTHER / UNCLASSIFIED",
+      "logon_type": 10,
+      "matched_events": 1,
+      "review_reasons": [
+        "IDENTITY_CONTEXT_NEEDED",
+        "REMOTE_INTERACTIVE_PRIVILEGED_LOGON",
+        "NEW_CATEGORY_LOGON_TYPE_COMBINATION"
+      ],
+      "verdict": "INVESTIGATE_CONTEXT_NOT_CONFIRMED_ATTACK"
+    }
+  ],
+  "number_of_review_groups": 2,
+  "status": "TRAINING_AGGREGATES_ONLY__NOT_A_COMPROMISE_VERDICT"
+}
