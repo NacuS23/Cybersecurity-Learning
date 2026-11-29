@@ -1027,3 +1027,16 @@ This is my quick recap file. Each section can be opened and closed on GitHub.
 - The original Day65 read-only Windows collector remains available for optional authorised use. **No command was run on the user's actual Windows PC and no new real account-category data was received**
 - **Day 66 training lab complete, 66/120 topics covered (55%)**, 54 remaining. Next meaningful practical step: run an authorised Windows category summary and validate it against private Windows Event Viewer context
 
+
+
+## Day 67 — Windows process creation (4688) triage (29 November 2026)
+
+- Advanced from repeated 4624/4672 logon counts to **Event 4688**, which describes process creation when the relevant Windows audit policy is enabled
+- Authored an executable Python detector of potentially unusual **Office parent → scripting child** process pairs, using normalized executable basenames; rejected unexpected JSON fields and unzoned timestamps; excluded command lines and identifiable real user/event data
+- Created **13 fictional 4688 records**: **five flagged** parent-child relationships (Word→PowerShell, Excel→cmd, Outlook→wscript, PowerPoint→mshta, Word→PowerShell 7); **one missing parent name**; seven other records deliberately unflagged
+- **Executed 15 Python unittest checks: all passed**. Actually ran detector on the fictional input and saved the observed JSON detection summary and test output in `02-endpoint-investigation/day-67-windows-process-creation-triage/evidence/`
+- Documented Event 4688's `NewProcessName` and process-parent field semantics, plus false-positive, spoofed executable and incomplete-audit limitations
+- Wrote a **read-only PowerShell 4688 readiness check** for the user's Windows computer; it prints only aggregate event counts and presence of process name fields, without raw process paths or commands. **Not run or verified on the user's Windows computer**
+- **No real compromise or live detector alert was claimed**; all five findings came from the synthetic fixture and are classified review-required, not attacks
+- **Day 67 worked lab completed; 67/120 topics covered (55.8%)**, 53 remaining. Next priority: user-run privacy-safe 4688 telemetry summary and/or a real SIEM ingestion lab with verified evidence
+
