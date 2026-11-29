@@ -1003,3 +1003,15 @@ This is my quick recap file. Each section can be opened and closed on GitHub.
 - Analytical conclusion: privilege frequencies cannot identify the account owners; OTHER/UNCLASSIFIED is a prompt for contextual review, **not proof of an attack**, and there is no evidence that a privilege was exploited
 - **Day 64 worked lesson complete, 64/120 topics covered (53.3%)**, 56 remaining. Next step: learner-run read-only PowerShell category summary to close the real-data evidence gap
 
+
+
+## Day 65 — Privileged Windows logon account correlation (28 November 2026)
+
+- Prepared a **read-only Windows PowerShell 5.1** helper to correlate Security Events **4672** and **4624** within a bounded query by **computer, Logon ID, account SID and ±60-second timestamp proximity**, grouping successful matches by built-in account category and LogonType; it prints only aggregate results
+- Built a fictional **14-record** normalized dataset (7 Event 4624, 7 Event 4672) and a standalone Python correlation model testing unique matches and four reasons to withhold attribution
+- **Locally executed 12 Python unit tests — 12 passed**. Observed synthetic output: **3 single verified matches**, **1 SID mismatch**, **2 without a nearby 4624**, **1 ambiguous duplicate**, **0 missing identifiers**
+- The three verified *fictional* matches were **SYSTEM / Service (5)**, **LOCAL SERVICE / Service (5)**, and **OTHER / UNCLASSIFIED / Interactive (2)**, one event each; OTHER is not automatically malicious
+- Explicit technical distinction: the Python validation model and tests ran in an isolated local environment. The Windows PowerShell script was **not executed on the user's computer**, and no new real Windows account-category evidence was received
+- Preserved the example, tests, local execution output and code in `02-endpoint-investigation/day-65-privileged-logon-account-correlation/`
+- **Day 65 worked lab complete; 65/120 topics covered (54.2%)**, 55 remaining. To validate actual account categories, execute the privacy-safe PowerShell helper locally and review only aggregate output
+
