@@ -1,0 +1,26 @@
+{
+  "4624_records": 7,
+  "4672_records": 7,
+  "ambiguous_multiple_4624": 1,
+  "categories_by_logon_type": [
+    {
+      "category": "LOCAL SERVICE",
+      "logon_type": "5",
+      "matched_events": 1
+    },
+    {
+      "category": "OTHER / UNCLASSIFIED",
+      "logon_type": "2",
+      "matched_events": 1
+    },
+    {
+      "category": "SYSTEM",
+      "logon_type": "5",
+      "matched_events": 1
+    }
+  ],
+  "matched_4672": 3,
+  "missing_identifiers": 0,
+  "no_nearby_4624": 2,
+  "sid_mismatch": 1
+}
