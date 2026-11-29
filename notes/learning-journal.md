@@ -1015,3 +1015,15 @@ This is my quick recap file. Each section can be opened and closed on GitHub.
 - Preserved the example, tests, local execution output and code in `02-endpoint-investigation/day-65-privileged-logon-account-correlation/`
 - **Day 65 worked lab complete; 65/120 topics covered (54.2%)**, 55 remaining. To validate actual account categories, execute the privacy-safe PowerShell helper locally and review only aggregate output
 
+
+
+## Day 66 — Privileged logon baseline comparison (29 November 2026)
+
+- Prepared and **executed** a Python baseline-comparison SOC training lab using two entirely fictional aggregate-only samples of Event 4624/4672 matched logons (no usernames, SIDs, hostnames, IP addresses or raw event details)
+- Both snapshots contain **12 events**, yet the second snapshot contains two new `OTHER / UNCLASSIFIED` category groups: LogonType **2 (Interactive)** and **10 (RemoteInteractive)**, each one event
+- Python comparator produced **4 changed category/type groups** and **2 flagged groups for context review**, explicitly **not proof of compromise**; simple volume changes in known SYSTEM/Service activity are not inherently suspicious
+- **14 Python unit tests passed** in the model's local execution environment; preserved the observed test output and tool-produced JSON under `02-endpoint-investigation/day-66-privileged-logon-baseline-triage/evidence/`
+- Validated privacy-safe schema that rejects raw identifiers and unexpected fields, negative counts and duplicates. Reviewed Microsoft Event 4624 LogonType definitions and Event 4672 interpretation
+- The original Day65 read-only Windows collector remains available for optional authorised use. **No command was run on the user's actual Windows PC and no new real account-category data was received**
+- **Day 66 training lab complete, 66/120 topics covered (55%)**, 54 remaining. Next meaningful practical step: run an authorised Windows category summary and validate it against private Windows Event Viewer context
+
