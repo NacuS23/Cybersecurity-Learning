@@ -1,0 +1,66 @@
+{
+  "events_analyzed": 13,
+  "flagged_events": 5,
+  "events_missing_parent_name": 1,
+  "unique_flagged_pairs": 5,
+  "flagged_pairs": [
+    {
+      "parent": "excel.exe",
+      "child": "cmd.exe",
+      "events": 1
+    },
+    {
+      "parent": "outlook.exe",
+      "child": "wscript.exe",
+      "events": 1
+    },
+    {
+      "parent": "powerpnt.exe",
+      "child": "mshta.exe",
+      "events": 1
+    },
+    {
+      "parent": "winword.exe",
+      "child": "powershell.exe",
+      "events": 1
+    },
+    {
+      "parent": "winword.exe",
+      "child": "pwsh.exe",
+      "events": 1
+    }
+  ],
+  "findings": [
+    {
+      "sample_record": 1,
+      "parent": "winword.exe",
+      "child": "powershell.exe",
+      "classification": "review_required_not_confirmed_attack"
+    },
+    {
+      "sample_record": 2,
+      "parent": "excel.exe",
+      "child": "cmd.exe",
+      "classification": "review_required_not_confirmed_attack"
+    },
+    {
+      "sample_record": 3,
+      "parent": "outlook.exe",
+      "child": "wscript.exe",
+      "classification": "review_required_not_confirmed_attack"
+    },
+    {
+      "sample_record": 4,
+      "parent": "powerpnt.exe",
+      "child": "mshta.exe",
+      "classification": "review_required_not_confirmed_attack"
+    },
+    {
+      "sample_record": 5,
+      "parent": "winword.exe",
+      "child": "pwsh.exe",
+      "classification": "review_required_not_confirmed_attack"
+    }
+  ],
+  "scope": "synthetic_4688_events_only_no_compromise_assessment"
+}
