@@ -1,0 +1,13 @@
+{"CreatorProcessName":"C:\\Program Files\\Microsoft Office\\WINWORD.EXE","EventID":4688,"NewProcessName":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","TimeCreated":"2026-11-28T12:00:00+00:00"}
+{"CreatorProcessName":"C:\\Program Files\\Microsoft Office\\EXCEL.EXE","EventID":4688,"NewProcessName":"C:\\Windows\\System32\\cmd.exe","TimeCreated":"2026-11-28T12:01:00+00:00"}
+{"CreatorProcessName":"C:\\Program Files\\Microsoft Office\\OUTLOOK.EXE","EventID":4688,"NewProcessName":"C:\\Windows\\System32\\wscript.exe","TimeCreated":"2026-11-28T12:02:00+00:00"}
+{"CreatorProcessName":"C:\\Program Files\\Microsoft Office\\POWERPNT.EXE","EventID":4688,"NewProcessName":"C:\\Windows\\System32\\mshta.exe","TimeCreated":"2026-11-28T12:03:00+00:00"}
+{"CreatorProcessName":"C:\\Program Files\\Microsoft Office\\WINWORD.EXE","EventID":4688,"NewProcessName":"C:\\Program Files\\PowerShell\\7\\pwsh.exe","TimeCreated":"2026-11-28T12:04:00+00:00"}
+{"CreatorProcessName":"C:\\Windows\\explorer.exe","EventID":4688,"NewProcessName":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","TimeCreated":"2026-11-28T12:05:00+00:00"}
+{"CreatorProcessName":"C:\\Windows\\System32\\services.exe","EventID":4688,"NewProcessName":"C:\\Windows\\System32\\cmd.exe","TimeCreated":"2026-11-28T12:06:00+00:00"}
+{"CreatorProcessName":"C:\\Program Files\\Microsoft Office\\WINWORD.EXE","EventID":4688,"NewProcessName":"C:\\Windows\\System32\\notepad.exe","TimeCreated":"2026-11-28T12:07:00+00:00"}
+{"CreatorProcessName":"C:\\Program Files\\Microsoft Office\\EXCEL.EXE","EventID":4688,"NewProcessName":"C:\\Windows\\explorer.exe","TimeCreated":"2026-11-28T12:08:00+00:00"}
+{"CreatorProcessName":"C:\\Windows\\System32\\cmd.exe","EventID":4688,"NewProcessName":"C:\\Windows\\System32\\whoami.exe","TimeCreated":"2026-11-28T12:09:00+00:00"}
+{"CreatorProcessName":"","EventID":4688,"NewProcessName":"C:\\Windows\\System32\\powershell.exe","TimeCreated":"2026-11-28T12:10:00+00:00"}
+{"CreatorProcessName":"C:\\Windows\\explorer.exe","EventID":4688,"NewProcessName":"C:\\Windows\\System32\\notepad.exe","TimeCreated":"2026-11-28T12:11:00+00:00"}
+{"CreatorProcessName":"C:\\Program Files\\Microsoft Office\\OUTLOOK.EXE","EventID":4688,"NewProcessName":"C:\\Program Files\\Microsoft Office\\WINWORD.EXE","TimeCreated":"2026-11-28T12:12:00+00:00"}
