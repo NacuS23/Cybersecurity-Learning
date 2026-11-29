@@ -1,0 +1,17 @@
+test_ambiguous_matches_not_counted_as_verified (test_correlation.TestPrivilegeCorrelation.test_ambiguous_matches_not_counted_as_verified) ... ok
+test_categories (test_correlation.TestPrivilegeCorrelation.test_categories) ... ok
+test_category_helpers (test_correlation.TestPrivilegeCorrelation.test_category_helpers) ... ok
+test_fixed_window_not_overclaim (test_correlation.TestPrivilegeCorrelation.test_fixed_window_not_overclaim) ... ok
+test_missing_identifier_is_separate_failure (test_correlation.TestPrivilegeCorrelation.test_missing_identifier_is_separate_failure) ... ok
+test_missing_nearby_4624 (test_correlation.TestPrivilegeCorrelation.test_missing_nearby_4624) ... ok
+test_no_data (test_correlation.TestPrivilegeCorrelation.test_no_data) ... ok
+test_record_totals (test_correlation.TestPrivilegeCorrelation.test_record_totals) ... ok
+test_reject_wrong_event_id (test_correlation.TestPrivilegeCorrelation.test_reject_wrong_event_id) ... ok
+test_sid_mismatch_not_treated_as_verified (test_correlation.TestPrivilegeCorrelation.test_sid_mismatch_not_treated_as_verified) ... ok
+test_unzoned_time_rejected (test_correlation.TestPrivilegeCorrelation.test_unzoned_time_rejected) ... ok
+test_verified_matches (test_correlation.TestPrivilegeCorrelation.test_verified_matches) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
