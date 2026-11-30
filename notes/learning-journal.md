@@ -1040,3 +1040,14 @@ This is my quick recap file. Each section can be opened and closed on GitHub.
 - **No real compromise or live detector alert was claimed**; all five findings came from the synthetic fixture and are classified review-required, not attacks
 - **Day 67 worked lab completed; 67/120 topics covered (55.8%)**, 53 remaining. Next priority: user-run privacy-safe 4688 telemetry summary and/or a real SIEM ingestion lab with verified evidence
 
+
+
+## Day 68 — Real Windows process-creation audit readiness (30 November 2026)
+
+- Learner personally ran a read-only `auditpol /get /subcategory:"Process Creation"` and a bounded Security `Get-WinEvent` query for ID **4688** over the previous 24 hours, with maximum **1,000** events and no changes to the Windows configuration
+- Actual user-provided results: `Detailed Tracking > Process Creation: No Auditing`; **4688 events found: 0**; **events with parent name: 0**; **events with child name: 0**
+- SOC interpretation: the process-creation auditing subcategory is disabled in the effective reported policy, explaining the absent Security 4688 telemetry. This is a **visibility gap**, not a finding of malware, no activity, or safety. The query also used `-ErrorAction SilentlyContinue`, so zero count alone is not diagnostic without the policy status
+- Documented Microsoft-referenced, optional local **Success auditing enable / new-event test / rollback** steps, with explicit warning about medium-high event volume, Security log retention and sensitive command-line arguments. **No such configuration change was performed** or confirmed
+- Preserved user-supplied aggregate output in `02-endpoint-investigation/day-68-real-windows-process-audit-readiness/evidence/learner-output.md`; no usernames, command lines, process paths, SIDs or raw event XML uploaded
+- **Day 68 completed as a real endpoint telemetry-readiness assessment: 68/120 topics covered (56.7%)**, 52 remaining. Next priority: opt-in enable and verify Event 4688 creation, or choose another telemetry source if user prefers no audit policy change
+
