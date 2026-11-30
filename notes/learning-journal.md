@@ -1051,3 +1051,15 @@ This is my quick recap file. Each section can be opened and closed on GitHub.
 - Preserved user-supplied aggregate output in `02-endpoint-investigation/day-68-real-windows-process-audit-readiness/evidence/learner-output.md`; no usernames, command lines, process paths, SIDs or raw event XML uploaded
 - **Day 68 completed as a real endpoint telemetry-readiness assessment: 68/120 topics covered (56.7%)**, 52 remaining. Next priority: opt-in enable and verify Event 4688 creation, or choose another telemetry source if user prefers no audit policy change
 
+
+
+## Day 69 — Real Windows 4688 auditing and benign Notepad validation (30 November 2026)
+
+- Learner independently opted to run the administrative audit-policy change `auditpol /set /subcategory:"Process Creation" /success:enable` on their own Windows PC; received command succeeded and `Detailed Tracking > Process Creation: Success`
+- First post-change user-provided results: **8 Event 4688 records**, with **8 parent names and 8 child/new-process names**, confirming that real Security-log process creation telemetry was now present
+- User then performed the benign **Notepad** follow-up, reporting **19 Event 4688 records**, **2 matching Notepad process events**, and **19 with parent information**. The different totals came from separate bounded queries and are **not** comparable activity-rate measurements
+- A Notepad event appearing twice does **not** prove two manual Notepad launches; actual parent executable names, per-event timestamps and process identifiers were not inspected
+- SOC disposition: **Process Creation monitoring enabled and real records verified; no malicious process chain or incident established.** Process command-line policy was not reported enabled and no live Python/SIEM detector was run on those records
+- Preserved only the learner's aggregate, privacy-safe output in `02-endpoint-investigation/day-69-real-windows-process-creation-verified/evidence/learner-output.md`, with analysis in the Day 69 README
+- **Day 69 real Windows telemetry milestone completed; 69/120 topics covered (57.5%)**, 51 remaining. Next practical: private process chain review or aggregate parent/child category counting using the now-available 4688 records
+
