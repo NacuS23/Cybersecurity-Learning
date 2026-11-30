@@ -26,10 +26,13 @@ Practical security investigations focused on Windows endpoints, authentication l
 | [Privileged account correlation and safeguards](02-endpoint-investigation/day-65-privileged-logon-account-correlation/README.md) | Executed Python model on 14 fictional 4624/4672 events; 12 unit tests passed | Host/Logon ID/SID matching, ambiguity detection, private Windows follow-up |
 | [Privileged logon baseline comparison](02-endpoint-investigation/day-66-privileged-logon-baseline-triage/README.md) | Python exercised on two fictional 12-event category summaries; 14 unit tests passed | Comparing baselines, type 10 context, safe triage without compromise claims |
 | [Windows 4688 process-creation triage](02-endpoint-investigation/day-67-windows-process-creation-triage/README.md) | 13 fictional process events; executed detector and 15 passing Python tests | Office-to-script parent–child detection, false positives, auditing readiness |
+| [Real Windows process-audit readiness](02-endpoint-investigation/day-68-real-windows-process-audit-readiness/README.md) | Learner-executed Windows `auditpol`: Process Creation No Auditing, 0 Event 4688 records | Telemetry gap diagnosis, audit configuration, safe optional validation |
 | [KQL detection unit tests and false-positive controls](02-endpoint-investigation/day-58-kql-detection-unit-tests/README.md) | 24 synthetic sign-ins; independently checked expected outputs, real KQL run pending | `toscalar()`, `materialize()`, joins, positive/negative testing |
 | [Windows Security event investigation](practical-labs/2026-09-20-windows-security-event-log-investigation/README.md) | Windows event data | Authentication, privilege context, event correlation |
 
 ## Current technical project
+
+**Day 68 real Windows finding:** [Process Creation auditing was disabled](02-endpoint-investigation/day-68-real-windows-process-audit-readiness/README.md) (reported as `No Auditing`), and the user's bounded Security query returned **0 Event 4688 records**. This is a genuine monitoring visibility gap, not evidence of no activity or compromise. The documented enable/test/rollback steps are **optional and not executed**.
 
 **Latest completed worked lab:** [Day 67 process-creation triage](02-endpoint-investigation/day-67-windows-process-creation-triage/README.md) — locally executed Python detector on 13 synthetic Event 4688 records, five parent–child findings and 15 passing tests. Real Windows process-auditing evidence was **not** collected; a privacy-safe readiness check is available but has not been executed.
 
