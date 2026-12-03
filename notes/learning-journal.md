@@ -1063,3 +1063,15 @@ This is my quick recap file. Each section can be opened and closed on GitHub.
 - Preserved only the learner's aggregate, privacy-safe output in `02-endpoint-investigation/day-69-real-windows-process-creation-verified/evidence/learner-output.md`, with analysis in the Day 69 README
 - **Day 69 real Windows telemetry milestone completed; 69/120 topics covered (57.5%)**, 51 remaining. Next practical: private process chain review or aggregate parent/child category counting using the now-available 4688 records
 
+
+
+## Day 70 — Privacy-safe 4688 process chain triage (3 December 2026)
+
+- Advanced from Day 69's **actual real-Windows Event 4688 logging proof** (19 later observed events, 2 Notepad matches) to a reproducible model for interpreting **parent→child** relationships
+- Prepared a **read-only PowerShell 5.1 helper** `classify_local_4688.ps1` which queries a bounded Security 4688 window, reads named XML fields `ParentProcessName` and `NewProcessName`, normalizes process basenames privately and prints **only aggregate counts**, no user/device/process paths or command lines. **Not executed on the user's actual PC**
+- Implemented and **executed** `triage.py` against **20 fictional normalized process events**: **5 Office→scripting review leads**, **3 PowerShell→Notepad controlled examples**, **10 other relationships**, **2 with missing process information**
+- **18 of 18 Python unittest tests passed** locally, including positive/negative cases, Windows path and quoting support, refusal of unexpected sensitive fields, malformed JSON and timestamps, incomplete events and summary privacy
+- Saved actual local model summary and test output in `02-endpoint-investigation/day-70-4688-process-chain-aggregate-triage/evidence/` and committed synthetic fixture and scripts
+- SOC finding: the five flagged cases were **simulated triage leads, not malware detections**, and the catch-all category is not a safety assurance; no actual Office/script process relationships were observed from the user's laptop
+- **Day 70 worked lesson complete: 70/120 covered (58.3%)**, 50 remaining. Priority: learner-run aggregate process-relationship query using current real 4688 auditing, then privately investigate any review-required category
+
