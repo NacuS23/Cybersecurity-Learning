@@ -1,0 +1,23 @@
+test_category_counts (test_triage.TestProcessCategories.test_category_counts) ... ok
+test_counts_sum_to_total (test_triage.TestProcessCategories.test_counts_sum_to_total) ... ok
+test_empty_sample (test_triage.TestProcessCategories.test_empty_sample) ... ok
+test_explorer_to_powershell_is_other (test_triage.TestProcessCategories.test_explorer_to_powershell_is_other) ... ok
+test_no_child_is_missing (test_triage.TestProcessCategories.test_no_child_is_missing) ... ok
+test_no_parent_is_missing (test_triage.TestProcessCategories.test_no_parent_is_missing) ... ok
+test_no_raw_identifiers_in_summary (test_triage.TestProcessCategories.test_no_raw_identifiers_in_summary) ... ok
+test_office_to_notepad_is_other (test_triage.TestProcessCategories.test_office_to_notepad_is_other) ... ok
+test_office_to_script (test_triage.TestProcessCategories.test_office_to_script) ... ok
+test_powershell_notepad (test_triage.TestProcessCategories.test_powershell_notepad) ... ok
+test_quoted_path_normalization (test_triage.TestProcessCategories.test_quoted_path_normalization) ... ok
+test_records (test_triage.TestProcessCategories.test_records) ... ok
+test_reject_bad_json (test_triage.TestProcessCategories.test_reject_bad_json) ... ok
+test_reject_extra_sensitive_fields (test_triage.TestProcessCategories.test_reject_extra_sensitive_fields) ... ok
+test_reject_invalid_timestamp (test_triage.TestProcessCategories.test_reject_invalid_timestamp) ... ok
+test_reject_naive_timestamp (test_triage.TestProcessCategories.test_reject_naive_timestamp) ... ok
+test_reject_wrong_event_id (test_triage.TestProcessCategories.test_reject_wrong_event_id) ... ok
+test_windows_path_normalization (test_triage.TestProcessCategories.test_windows_path_normalization) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.002s
+
+OK
