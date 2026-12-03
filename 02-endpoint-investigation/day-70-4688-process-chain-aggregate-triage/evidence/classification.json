@@ -1,0 +1,10 @@
+{
+  "events_analyzed": 20,
+  "category_counts": {
+    "office_to_scripting_review": 5,
+    "shell_to_notepad_training": 3,
+    "other_relationship": 10,
+    "missing_process_information": 2
+  },
+  "note": "Training-only classification. Review flags are not confirmed incidents."
+}
