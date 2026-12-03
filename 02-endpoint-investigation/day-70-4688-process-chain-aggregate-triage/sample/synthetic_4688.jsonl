@@ -1,0 +1,20 @@
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","ParentProcessName":"C:\\Program Files\\Office\\WINWORD.EXE","TimeCreated":"2026-12-03T14:00:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\cmd.exe","ParentProcessName":"C:\\Program Files\\Office\\EXCEL.EXE","TimeCreated":"2026-12-03T14:01:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\wscript.exe","ParentProcessName":"C:\\Program Files\\Office\\OUTLOOK.EXE","TimeCreated":"2026-12-03T14:02:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\mshta.exe","ParentProcessName":"C:\\Program Files\\Office\\POWERPNT.EXE","TimeCreated":"2026-12-03T14:03:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Program Files\\PowerShell\\7\\pwsh.exe","ParentProcessName":"C:\\Program Files\\Office\\WINWORD.EXE","TimeCreated":"2026-12-03T14:04:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\notepad.exe","ParentProcessName":"C:\\Program Files\\PowerShell\\7\\pwsh.exe","TimeCreated":"2026-12-03T14:05:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\notepad.exe","ParentProcessName":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","TimeCreated":"2026-12-03T14:06:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\notepad.exe","ParentProcessName":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","TimeCreated":"2026-12-03T14:07:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\cmd.exe","ParentProcessName":"C:\\Windows\\explorer.exe","TimeCreated":"2026-12-03T14:08:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","ParentProcessName":"C:\\Windows\\explorer.exe","TimeCreated":"2026-12-03T14:09:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\notepad.exe","ParentProcessName":"C:\\Program Files\\Office\\WINWORD.EXE","TimeCreated":"2026-12-03T14:10:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\whoami.exe","ParentProcessName":"C:\\Windows\\System32\\cmd.exe","TimeCreated":"2026-12-03T14:11:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\svchost.exe","ParentProcessName":"C:\\Windows\\System32\\services.exe","TimeCreated":"2026-12-03T14:12:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\notepad.exe","ParentProcessName":"C:\\Windows\\explorer.exe","TimeCreated":"2026-12-03T14:13:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\cmd.exe","ParentProcessName":"C:\\Windows\\System32\\services.exe","TimeCreated":"2026-12-03T14:14:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\calc.exe","ParentProcessName":"C:\\Windows\\explorer.exe","TimeCreated":"2026-12-03T14:15:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\mspaint.exe","ParentProcessName":"C:\\Windows\\explorer.exe","TimeCreated":"2026-12-03T14:16:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\explorer.exe","ParentProcessName":"C:\\Program Files\\Office\\EXCEL.EXE","TimeCreated":"2026-12-03T14:17:00+00:00"}
+{"EventID":4688,"NewProcessName":"C:\\Windows\\System32\\notepad.exe","ParentProcessName":"","TimeCreated":"2026-12-03T14:18:00+00:00"}
+{"EventID":4688,"NewProcessName":"","ParentProcessName":"C:\\Windows\\explorer.exe","TimeCreated":"2026-12-03T14:19:00+00:00"}
