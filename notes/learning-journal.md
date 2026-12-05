@@ -1075,3 +1075,8 @@ This is my quick recap file. Each section can be opened and closed on GitHub.
 - SOC finding: the five flagged cases were **simulated triage leads, not malware detections**, and the catch-all category is not a safety assurance; no actual Office/script process relationships were observed from the user's laptop
 - **Day 70 worked lesson complete: 70/120 covered (58.3%)**, 50 remaining. Priority: learner-run aggregate process-relationship query using current real 4688 auditing, then privately investigate any review-required category
 
+
+## Day 71 — Process and logon context (5 December 2026)
+
+- Seven synthetic correlation cases executed; all matched expectations. Two unique, one ambiguous, three unmatched, one missing. No new real Windows data. Standalone Node file not separately executed.
+- Worked lesson 71/120 (59.2%).
