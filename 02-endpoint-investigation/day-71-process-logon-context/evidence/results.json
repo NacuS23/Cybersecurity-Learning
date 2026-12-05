@@ -1,0 +1,22 @@
+{
+  "actual": [
+    "matched",
+    "matched",
+    "ambiguous",
+    "unmatched",
+    "unmatched",
+    "unmatched",
+    "missing"
+  ],
+  "expected": [
+    "matched",
+    "matched",
+    "ambiguous",
+    "unmatched",
+    "unmatched",
+    "unmatched",
+    "missing"
+  ],
+  "passed": 7,
+  "total": 7
+}
