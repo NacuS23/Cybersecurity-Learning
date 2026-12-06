@@ -1,0 +1,84 @@
+{
+  "tests": [
+    {
+      "name": "sorted timeline",
+      "passed": true
+    },
+    {
+      "name": "review chain",
+      "passed": true
+    },
+    {
+      "name": "privilege context",
+      "passed": true
+    },
+    {
+      "name": "routine chain",
+      "passed": true
+    },
+    {
+      "name": "cross host",
+      "passed": true
+    },
+    {
+      "name": "missing session",
+      "passed": true
+    },
+    {
+      "name": "cross boot",
+      "passed": true
+    },
+    {
+      "name": "different identity",
+      "passed": true
+    },
+    {
+      "name": "ambiguous",
+      "passed": true
+    },
+    {
+      "name": "future logon",
+      "passed": true
+    },
+    {
+      "name": "no privilege event",
+      "passed": true
+    },
+    {
+      "name": "stale logon",
+      "passed": true
+    }
+  ],
+  "output": [
+    {
+      "t": 20,
+      "status": "matched",
+      "logonType": 2,
+      "privilegesAssigned": true,
+      "review": true
+    },
+    {
+      "t": 25,
+      "status": "matched",
+      "logonType": 2,
+      "privilegesAssigned": true,
+      "review": false
+    },
+    {
+      "t": 30,
+      "status": "unmatched"
+    },
+    {
+      "t": 31,
+      "status": "missing"
+    },
+    {
+      "t": 32,
+      "status": "unmatched"
+    },
+    {
+      "t": 33,
+      "status": "unmatched"
+    }
+  ]
+}
