@@ -1080,3 +1080,8 @@ This is my quick recap file. Each section can be opened and closed on GitHub.
 
 - Seven synthetic correlation cases executed; all matched expectations. Two unique, one ambiguous, three unmatched, one missing. No new real Windows data. Standalone Node file not separately executed.
 - Worked lesson 71/120 (59.2%).
+
+## Day 72 — SOC incident timeline (6 December 2026)
+
+- AI-assisted synthetic lab: 12/12 JavaScript assertions passed; six process records, two matched, three unmatched, one missing, one review lead. No live Windows or SIEM data. Standalone Node file not separately run.
+- 72/120 topics covered (60%); 48 remaining.
