@@ -31,10 +31,13 @@ Practical security investigations focused on Windows endpoints, authentication l
 | [Privacy-safe 4688 process-chain classification](02-endpoint-investigation/day-70-4688-process-chain-aggregate-triage/README.md) | Python ran on 20 fictional normalized Event 4688 records; 18 passing tests; Windows query pending | Parent–child rules, false-positive controls, incomplete-data and privacy handling |
 | [Process and logon context](02-endpoint-investigation/day-71-process-logon-context/README.md) | Seven fictional correlation cases executed in JavaScript | Session matching, ambiguity, time boundaries |
 | [SOC incident timeline](02-endpoint-investigation/day-72-incident-timeline/README.md) | Fictional 4624/4672/4688 records; 12 passing assertions | Timeline reconstruction, privilege context, identity and boot boundaries |
+| [Day 73 Windows brute-force triage](02-endpoint-investigation/day-73-windows-brute-force-triage/README.md) | Real Windows audit policy and five 4624 service logons; no matching 4625 records; separate simulated case | Authentication triage, evidence limitations, incident response |
 | [KQL detection unit tests and false-positive controls](02-endpoint-investigation/day-58-kql-detection-unit-tests/README.md) | 24 synthetic sign-ins; independently checked expected outputs, real KQL run pending | `toscalar()`, `materialize()`, joins, positive/negative testing |
 | [Windows Security event investigation](practical-labs/2026-09-20-windows-security-event-log-investigation/README.md) | Windows event data | Authentication, privilege context, event correlation |
 
 ## Current technical project
+
+**Latest real Windows exercise:** [Day 73 authentication triage](02-endpoint-investigation/day-73-windows-brute-force-triage/README.md) — current Success and Failure logon auditing verified, five SYSTEM service logons examined, no matching failed logons in the seven-day query. Combined learning assessment: 93%; no compromise established.
 
 **Day 69 real Windows milestone:** The learner enabled Process Creation Success auditing on their own computer, verified eight initial Event 4688 records with parent and child names, then collected 19 process-creation events including **two Notepad matches** during a benign test. Read the [observations and limitations](02-endpoint-investigation/day-69-real-windows-process-creation-verified/README.md). No suspicious process chains or security compromise have been established.
 
