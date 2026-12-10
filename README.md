@@ -33,10 +33,13 @@ Practical security investigations focused on Windows endpoints, authentication l
 | [SOC incident timeline](02-endpoint-investigation/day-72-incident-timeline/README.md) | Fictional 4624/4672/4688 records; 12 passing assertions | Timeline reconstruction, privilege context, identity and boot boundaries |
 | [Day 73 Windows brute-force triage](02-endpoint-investigation/day-73-windows-brute-force-triage/README.md) | Real Windows audit policy and five 4624 service logons; no matching 4625 records; separate simulated case | Authentication triage, evidence limitations, incident response |
 | [Day 74 password spraying and incident response](02-endpoint-investigation/day-74-password-spraying-incident-response/README.md) | Learner-run 30-day PowerShell query returned blank output; separate fictional SOC case | Multi-account triage, persistence, email forwarding, exfiltration response |
+| [Day 75 data exfiltration triage](02-endpoint-investigation/day-75-data-exfiltration-triage/README.md) | Two real Windows network snapshots and valid Blizzard executable signature; separate fictional case | Traffic counter deltas, attribution limits, process identity, incident response |
 | [KQL detection unit tests and false-positive controls](02-endpoint-investigation/day-58-kql-detection-unit-tests/README.md) | 24 synthetic sign-ins; independently checked expected outputs, real KQL run pending | `toscalar()`, `materialize()`, joins, positive/negative testing |
 | [Windows Security event investigation](practical-labs/2026-09-20-windows-security-event-log-investigation/README.md) | Windows event data | Authentication, privilege context, event correlation |
 
 ## Current technical project
+
+**Day 75:** [Data exfiltration triage](02-endpoint-investigation/day-75-data-exfiltration-triage/README.md) — real Wi-Fi counter differences of 6.96 MiB sent and 566.87 MiB received, Steam connections increased from 3 to 93, and Battle.net Agent.exe signature verified. Process-level byte attribution remains unverified; no confirmed exfiltration. Assessment: 67%.
 
 **Day 74:** [Password spraying and incident response](02-endpoint-investigation/day-74-password-spraying-incident-response/README.md) — learner ran a 30-day failed-logon grouping query with blank output; suppressed errors limit interpretation. Separate simulated investigation scored 85%.
 
