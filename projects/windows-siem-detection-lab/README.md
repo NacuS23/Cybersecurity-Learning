@@ -1,6 +1,6 @@
 # Windows SIEM & Detection Engineering Home Lab
 
-**Status:** Planned — setup not started  
+**Status:** Planned — setup not started. Design and sizing documented in [Day 84](../../03-siem-wazuh-lab/day-84-wazuh-lab-design/README.md); host check pending  
 **Type:** Proposed hands-on portfolio project; not a completed investigation  
 **Budget goal:** Free software, existing computer, no paid TryHackMe subscription  
 **Focus:** Central log collection, alert triage, and a custom detection rule

@@ -1085,3 +1085,9 @@ This is my quick recap file. Each section can be opened and closed on GitHub.
 
 - AI-assisted synthetic lab: 12/12 JavaScript assertions passed; six process records, two matched, three unmatched, one missing, one review lead. No live Windows or SIEM data. Standalone Node file not separately run.
 - 72/120 topics covered (60%); 48 remaining.
+
+## Day 84 — Wazuh home lab design and host readiness (20 December 2026)
+
+- Started the Days 84–90 real Wazuh lab block. Documented the planned architecture (Wazuh server VM + Windows agent VM with Sysmon), component roles, official sizing (OVA default 4 cores / 8 GB RAM / 50 GB) and security considerations, including changing the shared default credentials.
+- Prepared read-only PowerShell host checks (RAM, free disk, CPU, virtualisation). **Not yet run**; hypervisor choice and learner answers to five review questions pending.
+- No VM or Wazuh component installed; no SIEM data claimed. Next: Day 85 OVA import, password changes, dashboard access.

@@ -43,6 +43,8 @@ Practical security investigations focused on Windows endpoints, authentication l
 
 ## Current technical project
 
+**Day 84:** [Wazuh home lab design and host readiness](03-siem-wazuh-lab/day-84-wazuh-lab-design/README.md) — planned architecture, sizing and security considerations for the Days 84–90 Wazuh lab; host check and learner answers pending. Nothing installed yet.
+
 **Day 83:** [SIEM alert investigation and event correlation](02-endpoint-investigation/day-83-siem-alert-investigation-correlation/README.md) — assistant-guided fictional SIEM investigation; learner answers and feedback recorded; no live SIEM or telemetry.
 
 **Day 82:** [SOC incident report](02-endpoint-investigation/day-82-soc-incident-report/README.md) — assistant-completed fictional incident report; eight report consistency checks passed. No live evidence or containment actions were performed.
