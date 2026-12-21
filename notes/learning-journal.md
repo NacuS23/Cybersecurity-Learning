@@ -1091,3 +1091,9 @@ This is my quick recap file. Each section can be opened and closed on GitHub.
 - Started the Days 84–90 real Wazuh lab block. Documented the planned architecture (Wazuh server VM + Windows agent VM with Sysmon), component roles, official sizing (OVA default 4 cores / 8 GB RAM / 50 GB) and security considerations, including changing the shared default credentials.
 - Prepared read-only PowerShell host checks (RAM, free disk, CPU, virtualisation). **Not yet run**; hypervisor choice and learner answers to five review questions pending.
 - No VM or Wazuh component installed; no SIEM data claimed. Next: Day 85 OVA import, password changes, dashboard access.
+
+## Day 85 — Wazuh server install and first-access hardening (21 December 2026)
+
+- Prepared the server deployment procedure for the current **Wazuh 5.0.0 OVA**: SHA-512 verification, VirtualBox import at 4 cores / 8 GB, VMSVGA graphics, UTC hardware clock, bridged networking, forced `wazuh-user` password change, reading the per-VM generated admin password, rotating it with `wazuh-passwords-tool.sh`, and dashboard access.
+- Updated Day 84 sizing and credential notes for Wazuh 5.0 (16 GB default, generated admin password).
+- **Not yet executed**; Day 84 host check and learner answers for Days 84–85 pending. No credentials recorded. Next: Day 86 Windows agent enrolment.

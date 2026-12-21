@@ -25,7 +25,7 @@ Design a small home SOC lab in which a Windows endpoint sends real Windows Event
 
 ## 2. Sizing
 
-Official Wazuh documentation (version 4.14.x at the time of writing) gives the pre-built OVA a default of **4 CPU cores, 8 GB RAM and 50 GB storage**. A Windows test VM needs roughly a further 4 GB RAM and about 40 GB disk.
+Official Wazuh documentation was checked on 21 December 2026. The current OVA is **Wazuh 5.0.0**, which defaults to **8 cores, 16 GB RAM and 50 GB disk** and can be reduced to **4 cores / 8 GB RAM** for up to 25 agents (earlier 4.14.x OVAs defaulted to 4 cores / 8 GB). A Windows test VM needs roughly a further 4 GB RAM and about 40 GB disk.
 
 | Host RAM | Feasible layout |
 | --- | --- |
@@ -37,7 +37,7 @@ Hardware virtualisation must be enabled in the host firmware (BIOS/UEFI).
 
 ## 3. Security considerations
 
-- Every copy of the Wazuh OVA ships with the same default credentials (`wazuh-user` and dashboard `admin`). These must be changed on first access (Day 85).
+- The OS account `wazuh-user` / `wazuh` is the same on every copy (Wazuh 5.0 forces a change at first login). Older 4.x OVAs also shared the dashboard `admin` password; 5.0 generates one per VM. Both are rotated on first access (Day 85).
 - Keep the lab VMs on a host-only or NAT network. Do not expose the dashboard to the internet.
 - Only collect logs from machines and accounts I own or am authorised to monitor.
 
@@ -85,4 +85,4 @@ Lesson content only. No commands have been run on the learner's PC for this day,
 
 ## Next
 
-**Day 85:** import the Wazuh OVA (or use an alternative layout based on the host check), change the default passwords and reach the dashboard.
+**Day 85:** [import the Wazuh OVA, rotate credentials and reach the dashboard](../day-85-wazuh-server-install/README.md).
