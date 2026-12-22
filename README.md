@@ -49,7 +49,7 @@ Practical security investigations focused on Windows endpoints, authentication l
 
 **Day 85:** [Wazuh server install and first-access hardening](03-siem-wazuh-lab/day-85-wazuh-server-install/README.md) — prepared procedure for the Wazuh 5.0.0 OVA: hash verification, VirtualBox settings, credential rotation and dashboard access. Not yet executed.
 
-**Day 84:** [Wazuh home lab design and host readiness](03-siem-wazuh-lab/day-84-wazuh-lab-design/README.md) — planned architecture, sizing and security considerations for the Days 84–90 Wazuh lab; host check and learner answers pending. Nothing installed yet.
+**Day 84:** [Wazuh home lab design and host check](03-siem-wazuh-lab/day-84-wazuh-lab-design/README.md) — real capacity check of my laptop (15.7 GB RAM, 10 cores, 34.2 GB free disk) and a lab design revised to fit it. Wazuh not installed yet.
 
 **Day 83:** [SIEM alert investigation and event correlation](02-endpoint-investigation/day-83-siem-alert-investigation-correlation/README.md) — assistant-guided fictional SIEM investigation; learner answers and feedback recorded; no live SIEM or telemetry.
 

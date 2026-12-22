@@ -1,88 +1,82 @@
-# Day 84 — Wazuh home lab design and host readiness
+# Day 84 - Wazuh home lab design and host check
 
-20 December 2026. Planning lesson for the Days 84–90 Wazuh lab. **Nothing has been installed yet.** Host specifications, VM software and learner answers are still pending, and no SIEM ingestion is claimed.
+Today I planned my home SOC lab and checked whether my own laptop can run it. The most important lesson was that **capacity planning comes before installation**: my RAM and processor are fine, but free disk space is the limit, and that changed the design.
 
-## Objective
+The host check below is **real output from my computer**. Wazuh is not installed yet.
 
-Design a small home SOC lab in which a Windows endpoint sends real Windows Event Log and Sysmon data to a Wazuh server, and check whether the host PC can run it.
+## What I wanted to find out
 
-## 1. Lab architecture (planned)
+- What does each part of a Wazuh SIEM do?
+- Can my laptop run a Wazuh server and a monitored Windows computer?
+- If not, how should I change the design?
 
-```text
-[ Host PC ]
-   ├── VM 1: Wazuh server (manager + indexer + dashboard)
-   └── VM 2: Windows 10/11 + Wazuh agent + Sysmon
-         └── forwards events ──► Wazuh manager ──► indexer ──► dashboard (investigation)
-```
+## How the lab fits together
 
-| Component | Role in the SOC workflow |
+| Component | What it does |
 | --- | --- |
-| Wazuh manager | Receives agent events, decodes them and applies detection rules |
-| Wazuh indexer | Stores alerts and events so they can be searched |
-| Wazuh dashboard | Web interface used to search, filter and investigate alerts |
-| Wazuh agent | Runs on the endpoint and collects Windows Event Log data |
-| Sysmon | Adds detailed process, network-connection and file events that default Windows logging does not record |
+| Wazuh agent | Runs on the Windows computer and collects its logs |
+| Wazuh manager | Receives the logs and applies detection rules |
+| Wazuh indexer | Stores alerts so they can be searched |
+| Wazuh dashboard | The web page used to search and investigate alerts |
+| Sysmon | Adds detailed process, network and DNS events to the Windows logs |
 
-## 2. Sizing
+## Practical - Check my laptop
 
-Official Wazuh documentation was checked on 21 December 2026. The current OVA is **Wazuh 5.0.0**, which defaults to **8 cores, 16 GB RAM and 50 GB disk** and can be reduced to **4 cores / 8 GB RAM** for up to 25 agents (earlier 4.14.x OVAs defaulted to 4 cores / 8 GB). A Windows test VM needs roughly a further 4 GB RAM and about 40 GB disk.
-
-| Host RAM | Feasible layout |
-| --- | --- |
-| 16 GB or more | Full two-VM lab (Wazuh VM + Windows agent VM) |
-| About 12 GB | Possible but tight; reduce Windows VM memory and close other applications |
-| 8 GB | Wazuh VM only; install the agent on a separate Windows machine |
-
-Hardware virtualisation must be enabled in the host firmware (BIOS/UEFI).
-
-## 3. Security considerations
-
-- The OS account `wazuh-user` / `wazuh` is the same on every copy (Wazuh 5.0 forces a change at first login). Older 4.x OVAs also shared the dashboard `admin` password; 5.0 generates one per VM. Both are rotated on first access (Day 85).
-- Keep the lab VMs on a host-only or NAT network. Do not expose the dashboard to the internet.
-- Only collect logs from machines and accounts I own or am authorised to monitor.
-
-## 4. Host readiness check (learner task, pending)
-
-Read-only PowerShell commands to run on the host:
+I used these read-only PowerShell commands:
 
 ```powershell
-# Total RAM in GB
 (Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory/1GB
-# Free disk space per drive
 Get-PSDrive -PSProvider FileSystem | Select Name,@{n='FreeGB';e={[math]::Round($_.Free/1GB,1)}}
-# CPU cores and logical processors
 Get-CimInstance Win32_Processor | Select Name,NumberOfCores,NumberOfLogicalProcessors
-# Is hardware virtualisation enabled in firmware?
+Get-CimInstance Win32_ComputerSystem | Select HypervisorPresent
 (Get-CimInstance Win32_Processor).VirtualizationFirmwareEnabled
 ```
 
-| Check | Result |
-| --- | --- |
-| RAM | _pending_ |
-| Free disk | _pending_ |
-| CPU cores / threads | _pending_ |
-| Virtualisation enabled | _pending_ |
-| Hypervisor (VirtualBox / VMware / Hyper-V) | _pending_ |
-| Chosen layout | _pending, depends on results above_ |
+### Actual results
 
-## 5. Review questions (learner answers pending)
+| Check | Result | Enough for the lab? |
+| --- | --- | --- |
+| RAM | 15.7 GB | Yes, for one 8 GB virtual machine |
+| Free disk (C:) | 34.2 GB | **No**, space must be freed first |
+| Processor | Intel Core i7-13620H, 10 cores / 16 threads | Yes |
+| HypervisorPresent | True | Yes |
+| VirtualizationFirmwareEnabled | False | See below |
 
-1. Which Wazuh component would you open to search for a failed-logon alert?
-2. Why add Sysmon when Windows already has Event Viewer?
-3. A host has 12 GB RAM. Can it run both VMs comfortably? What would you change?
-4. Why is leaving `admin:admin` unchanged a real risk, even in a home lab?
-5. An agent shows as "disconnected" in the dashboard. Name two things you would check.
+### Interpreting the results
 
-## Key learnings
+The last two results look like they disagree. When Windows is already running a hypervisor, `VirtualizationFirmwareEnabled` can report `False` even though virtualisation is on. `HypervisorPresent: True` shows that a hypervisor is running, so virtualisation is available. **One field on its own would have given me the wrong answer.**
 
-- A SIEM deployment separates collection (agent), detection (manager), storage (indexer) and investigation (dashboard).
-- Sysmon fills telemetry gaps in default Windows logging, which matters for detecting process and network behaviour.
-- Capacity planning comes before installation: an undersized SIEM VM produces an unstable lab and missing data.
+## Design decision
 
-## Evidence status
+The Wazuh 5.0.0 virtual machine defaults to 8 cores, 16 GB RAM and a 50 GB disk. Its documentation allows 4 cores and 8 GB RAM for up to 25 agents.
 
-Lesson content only. No commands have been run on the learner's PC for this day, no VM exists, and no Wazuh component is installed.
+My first plan used two virtual machines: a Wazuh server and a separate Windows computer. The second one would need roughly another 4 GB RAM and 40 GB disk, which does not fit. The revised plan is:
+
+```text
+[ My Windows laptop ]
+   ├── Wazuh agent + Sysmon (collects real Windows logs)
+   │         │
+   │         ▼
+   └── Virtual machine: Wazuh server
+         manager -> indexer -> dashboard
+```
+
+- One virtual machine instead of two, set to 4 cores and 8 GB RAM.
+- The agent runs on the laptop itself, so the lab uses real Windows events.
+- Because this is my everyday computer, I will only run harmless tests on it and will not run malware or attack tools.
+
+## Security considerations
+
+- Change the default `wazuh-user` password at first login and rotate the dashboard `admin` password.
+- Never expose the dashboard to the internet.
+- Never commit passwords or unredacted personal logs to GitHub.
+
+## What I learned
+
+- A SIEM separates collection (agent), detection (manager), storage (indexer) and investigation (dashboard).
+- Check resources before installing. A SIEM that runs out of disk or memory can lose data.
+- Compare more than one piece of evidence before drawing a conclusion, as with the two virtualisation results.
 
 ## Next
 
-**Day 85:** [import the Wazuh OVA, rotate credentials and reach the dashboard](../day-85-wazuh-server-install/README.md).
+Free up disk space, then [Day 85: install the Wazuh server](../day-85-wazuh-server-install/README.md).

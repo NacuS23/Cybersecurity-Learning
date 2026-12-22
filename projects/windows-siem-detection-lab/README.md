@@ -1,6 +1,6 @@
 # Windows SIEM & Detection Engineering Home Lab
 
-**Status:** Planned — setup not started. Design and sizing documented in [Day 84](../../03-siem-wazuh-lab/day-84-wazuh-lab-design/README.md); host check pending  
+**Status:** Planned — setup not started. Design and sizing documented in [Day 84](../../03-siem-wazuh-lab/day-84-wazuh-lab-design/README.md); host check completed, disk space to be freed before installation  
 **Type:** Proposed hands-on portfolio project; not a completed investigation  
 **Budget goal:** Free software, existing computer, no paid TryHackMe subscription  
 **Focus:** Central log collection, alert triage, and a custom detection rule
@@ -32,7 +32,7 @@ This is a **planned topology**, not evidence that Wazuh is installed.
 
 ## Proposed milestones and evidence checklist
 
-- [ ] **Check local resources.** Record available CPU, RAM, storage and virtualization capability; choose a feasible Linux VM or other non-billable deployment.
+- [x] **Check local resources.** Record available CPU, RAM, storage and virtualization capability; choose a feasible Linux VM or other non-billable deployment.
 - [ ] **Install a test SIEM.** Deploy Wazuh server, indexer and dashboard in an isolated, controlled environment.
 - [ ] **Connect one Windows endpoint.** Install and enrol the Wazuh Windows agent; show the endpoint connected to the manager.
 - [ ] **Ingest actual events.** Verify at least one Windows Security event appears in the dashboard with its timestamp, host and event ID.
