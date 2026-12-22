@@ -37,6 +37,7 @@ Practical security investigations focused on Windows endpoints, authentication l
 | [Day 83 SIEM alert investigation and event correlation](02-endpoint-investigation/day-83-siem-alert-investigation-correlation/README.md) | Assistant-guided fictional SIEM scenario; learner answers and coaching feedback recorded; no live SIEM or telemetry | Alert triage, process/DNS/network correlation, Base64 inspection, evidence preservation and incident response |
 | [Day 82 SOC incident report](02-endpoint-investigation/day-82-soc-incident-report/README.md) | Assistant-worked fictional incident report; eight consistency checks passed; no live evidence | Executive summary, evidence register, timeline, severity, escalation and closure criteria |
 | [Day 81 DNS incident response and containment](02-endpoint-investigation/day-81-dns-incident-response-containment/README.md) | Assistant-worked fictional incident; five scenario consistency checks passed; no live containment | Alert validation, evidence preservation, scoped containment, recovery and incident reporting |
+| [Day 80 DNS beaconing threat hunt](02-endpoint-investigation/day-80-dns-beaconing-threat-hunt/README.md) | Simulated hunt on fictional DNS records; Python hunt script with 5 passing tests; no live telemetry | Hypothesis-driven hunting, beacon timing and jitter, coefficient of variation, Sysmon Event 22, baselining |
 | [Day 79 DNS tunnelling detection](02-endpoint-investigation/day-79-dns-tunnelling-detection/README.md) | Assistant-worked fictional dataset; four calculation checks passed; no packet capture | Query length, label entropy, TXT volume, NXDOMAIN and frequency analysis |
 | [Day 78 DNS threat detection](02-endpoint-investigation/day-78-dns-threat-detection/README.md) | Assistant-worked fictional DNS dataset; no new Windows DNS telemetry | DNS tunnelling, beaconing, DGA indicators, evidence correlation |
 | [Day 77 IP reputation and threat intelligence](02-endpoint-investigation/day-77-ip-reputation-threat-intelligence/README.md) | Assistant-worked fictional case using documentation-range IPs; no live reputation lookups | Threat-intelligence enrichment, confidence, false positives, evidence correlation |
@@ -55,6 +56,8 @@ Practical security investigations focused on Windows endpoints, authentication l
 **Day 82:** [SOC incident report](02-endpoint-investigation/day-82-soc-incident-report/README.md) — assistant-completed fictional incident report; eight report consistency checks passed. No live evidence or containment actions were performed.
 
 **Day 81:** [DNS incident response and containment](02-endpoint-investigation/day-81-dns-incident-response-containment/README.md) — assistant-completed fictional SOC case; five scenario consistency checks passed. No real endpoint telemetry, isolation, blocking or recovery actions were performed.
+
+**Day 80:** [DNS beaconing threat hunt](02-endpoint-investigation/day-80-dns-beaconing-threat-hunt/README.md) — simulated hunt that flagged a 5-minute beacon by timing regularity (CV), separated it from a benign updater, and set out Sysmon Event 22/3 next steps.
 
 **Day 79:** [DNS tunnelling detection](02-endpoint-investigation/day-79-dns-tunnelling-detection/README.md) — assistant-completed fictional dataset with four calculation checks; Windows DNS telemetry and packet capture remain pending.
 

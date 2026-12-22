@@ -1,0 +1,268 @@
+[
+ {
+  "time": "2026-12-16T09:00:00",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:00:00",
+  "host": "WS-203",
+  "domain": "news.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:00:20",
+  "host": "WS-203",
+  "domain": "news.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:01:50",
+  "host": "WS-203",
+  "domain": "news.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:03:00",
+  "host": "WS-202",
+  "domain": "updates.vendor.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:04:56",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:09:56",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:10:00",
+  "host": "WS-205",
+  "domain": "rare-site.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:13:30",
+  "host": "WS-203",
+  "domain": "news.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:15:00",
+  "host": "WS-203",
+  "domain": "news.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:15:01",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:15:05",
+  "host": "WS-205",
+  "domain": "rare-site.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:16:30",
+  "host": "WS-203",
+  "domain": "news.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:20:10",
+  "host": "WS-205",
+  "domain": "rare-site.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:20:11",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:23:10",
+  "host": "WS-203",
+  "domain": "news.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:24:10",
+  "host": "WS-203",
+  "domain": "news.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:25:10",
+  "host": "WS-203",
+  "domain": "news.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:25:12",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:26:40",
+  "host": "WS-203",
+  "domain": "news.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:30:11",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:33:20",
+  "host": "WS-203",
+  "domain": "news.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:35:10",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:40:15",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:45:15",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:50:14",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:53:20",
+  "host": "WS-203",
+  "domain": "news.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T09:55:02",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T10:00:07",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T10:03:29",
+  "host": "WS-202",
+  "domain": "updates.vendor.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T10:05:19",
+  "host": "WS-204",
+  "domain": "cdn-sync.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T11:03:13",
+  "host": "WS-202",
+  "domain": "updates.vendor.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T12:03:43",
+  "host": "WS-202",
+  "domain": "updates.vendor.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T13:03:52",
+  "host": "WS-202",
+  "domain": "updates.vendor.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T14:03:25",
+  "host": "WS-202",
+  "domain": "updates.vendor.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T15:03:19",
+  "host": "WS-202",
+  "domain": "updates.vendor.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T16:03:04",
+  "host": "WS-202",
+  "domain": "updates.vendor.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ },
+ {
+  "time": "2026-12-16T17:02:44",
+  "host": "WS-202",
+  "domain": "updates.vendor.example",
+  "qtype": "A",
+  "rcode": "NOERROR"
+ }
+]

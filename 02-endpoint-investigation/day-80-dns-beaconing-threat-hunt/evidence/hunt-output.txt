@@ -1,0 +1,5 @@
+host     domain                       n mean_gap_s     cv  flag
+WS-202   updates.vendor.example       9     3598.0  0.006  REGULAR - review
+WS-203   news.example                12      290.9  1.208  irregular
+WS-204   cdn-sync.example            14      301.5   0.02  REGULAR - review
+WS-205   rare-site.example            3      305.0    0.0  too few

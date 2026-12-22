@@ -1,0 +1,10 @@
+test_beacon_flagged (test_beacon_hunt.BeaconHuntTests.test_beacon_flagged) ... ok
+test_benign_updater_also_regular (test_beacon_hunt.BeaconHuntTests.test_benign_updater_also_regular) ... ok
+test_human_browsing_irregular_despite_similar_mean (test_beacon_hunt.BeaconHuntTests.test_human_browsing_irregular_despite_similar_mean) ... ok
+test_single_query_handled (test_beacon_hunt.BeaconHuntTests.test_single_query_handled) ... ok
+test_too_few_samples_not_judged (test_beacon_hunt.BeaconHuntTests.test_too_few_samples_not_judged) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK

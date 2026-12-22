@@ -1097,3 +1097,9 @@ This is my quick recap file. Each section can be opened and closed on GitHub.
 - Prepared the server deployment procedure for the current **Wazuh 5.0.0 OVA**: SHA-512 verification, VirtualBox import at 4 cores / 8 GB, VMSVGA graphics, UTC hardware clock, bridged networking, forced `wazuh-user` password change, reading the per-VM generated admin password, rotating it with `wazuh-passwords-tool.sh`, and dashboard access.
 - Updated Day 84 sizing and credential notes for Wazuh 5.0 (16 GB default, generated admin password).
 - **Not yet executed**; Day 84 host check and learner answers for Days 84–85 pending. No credentials recorded. Next: Day 86 Windows agent enrolment.
+
+## Day 80 — DNS beaconing threat hunt (completed 22 December 2026)
+
+- Filled the missing Day 80 between DNS tunnelling (79) and DNS incident response (81). Hypothesis-driven hunt for beaconing using gap timing and coefficient of variation.
+- Executed `beacon_hunt.py` on 38 fictional DNS records: WS-204 flagged (≈301 s, CV 0.020), WS-202 regular but likely benign updater (baseline candidate), WS-203 irregular despite similar mean, WS-205 too few samples. **5/5 unit tests passed.**
+- No real telemetry. Learner answers and coaching feedback recorded; covered Sysmon Event 22 as the source for DNS-by-process, which carries into the Wazuh lab.
